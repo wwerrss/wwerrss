@@ -11,7 +11,7 @@ Full-stack & systems-oriented developer based in Indonesia. I build open-source 
 > - **21 Interactive Modules & 4 Career Tracks:** Security Analyst (SOC), Penetration Tester, Security Engineer, and AI & Agentic Security (`CYBER-0` & `CYBER-1` foundations included).
 > - **Memory-Safe Rust -> WebAssembly Engine (`#![forbid(unsafe_code)]`):** Virtual Linux Shell (`student@cyberpress`), Simulated Network, SOC Alert Triage, Tabletop Crisis Simulator, and 6 Interactive View Sites.
 > - **Cold Boot 3D Hardware Lab (Three.js):** Interactive 3D desktop assembly & forensic recovery scenarios with instant **English & Bahasa Indonesia** language switching.
-> - **Open for Global Collaboration (MIT License):** [🚀 Launch Live App](https://cyberpress-lab.pages.dev) · [📦 Repository](https://github.com/wwerrss/cyberpress) · [🤝 Good First Issues](https://github.com/wwerrss/cyberpress/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [📖 Contributing Guide](https://github.com/wwerrss/cyberpress/blob/main/CONTRIBUTING.md)
+> - **Open for Global Collaboration (MIT License):** [🚀 Launch Live App](https://cyberpress-lab.pages.dev) · [📦 Repository](https://github.com/wwerrss/cyberpress) · [🤝 Good First Issues](https://github.com/wwerrss/cyberpress/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [🗺️ Public Roadmap](https://github.com/users/wwerrss/projects/2) · [📖 Contributing Guide](https://github.com/wwerrss/cyberpress/blob/main/CONTRIBUTING.md)
 
 ---
 
